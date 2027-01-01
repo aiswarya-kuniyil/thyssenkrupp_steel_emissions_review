@@ -3,7 +3,7 @@ Emissions and waste review carried out using Power Query, Excel and an interacti
 # Emissions and waste review: thyssenkrupp Steel Europe
 Independent portfolio project based on public EU data. Not affiliated with thyssenkrupp or any other companies.
 
-**[Open the interactive dashboard](https://public.tableau.com/app/profile/aiswarya.kuniyil/viz/thyssenkruppSteelemissionsreview2017-2024/Dashboard)** | **[Read the 2-page report](04_report/management_report.pdf)
+**[Interactive dashboard](https://public.tableau.com/app/profile/aiswarya.kuniyil/viz/thyssenkruppSteelemissionsreview2017-2024/Dashboard)** | **[Report](thyssenkrupp_emissions_report.pdf)
 ![Dashboard](Dashboard.png)
 
 ## Question
